@@ -1,2 +1,15 @@
-# -adwqetq
-sdadqd
+# Obsidian Hub
+
+Encrypted multi-game launcher (`ChaCha8 + SHA-256` authenticated vault + hardened Luau VM).
+
+## Supported Games
+- **FLICK [FPS]** (`v5.0 [Protected]`, PlaceId `136801880565837`)
+- **HELMETCAM [SKINS]** (`v5.0 [Protected]`, PlaceId `124079485347539`)
+- **ARMAGEDDON** (`v4.0 [Obsidian]`, PlaceId `109353126672645`)
+- **FIRECRACKER MAYHEM** (`v4.0 [Obsidian]`, PlaceId `91145445032382`)
+
+## Loader
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/scripter156763625/-adwqetq/main/hub.luau"))()
+```
+
