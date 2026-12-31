@@ -13,3 +13,9 @@ Encrypted multi-game launcher (`ChaCha8 + SHA-256` authenticated vault + hardene
 loadstring(game:HttpGet("https://raw.githubusercontent.com/scripter156763625/-adwqetq/main/hub.luau"))()
 ```
 
+## Stealth Luau Bridge (Hardened VM)
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/scripter156763625/-adwqetq/main/bridge.luau"))()
+```
+
+
