@@ -3,6 +3,7 @@
 Encrypted multi-game launcher (`ChaCha8 + SHA-256` authenticated vault + hardened Luau VM).
 
 ## Supported Games
+- **SNIPER ARENA** (`v4.1 [Protected]`, PlaceId `119259569670784`)
 - **FLICK [FPS]** (`v5.0 [Protected]`, PlaceId `136801880565837`)
 - **HELMETCAM [SKINS]** (`v5.0 [Protected]`, PlaceId `124079485347539`)
 - **ARMAGEDDON** (`v4.0 [Obsidian]`, PlaceId `109353126672645`)
